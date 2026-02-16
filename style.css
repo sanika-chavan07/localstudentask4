@@ -1,0 +1,16 @@
+.bgColor{
+  background-image: url("https://image.slidesdocs.com/responsive-images/background/pink-flowers-watercolor-nature-simple-floral-powerpoint-background_58c487484c__960_540.jpg");
+}
+
+.cardsColor{
+  background-color: hwb(315 49% 6%);
+
+}
+.cardColor{
+  background-color: lab(88.95% -6.74 -8.94);
+
+}
+.cardcolor{
+  background-color: lab(90.82% -23.92 58.87);
+
+}
